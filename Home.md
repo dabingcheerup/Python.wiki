@@ -1,6 +1,5 @@
 #LeetCode
-01172017
-##twoSum
+##twoSum 01172017
 ###[List](http://www.runoob.com/python/python-lists.html)
 Python 表达式 结果 描述  
 len([1, 2, 3]) 3 长度  
@@ -8,10 +7,30 @@ len([1, 2, 3]) 3 长度
 ['Hi!'] * 4   ['Hi!', 'Hi!', 'Hi!', 'Hi!'] 重复  
 3 in [1, 2, 3] True 元素是否存在于列表中  
 for x in [1, 2, 3]: print x, 1 2 3 迭代  
-range(start,end)
-##Hamming Distance
+range(start,end)  
+##Hamming Distance 01182017
 ###[位运算](http://www.runoob.com/python/python-operators.html)
 ###[类型转换](http://www.runoob.com/python/python-numbers.html)
 bin(x)  
 **十进制转换为二进制  结果是字符串**     
-###[str count方法](http://www.runoob.com/python/att-string-count.html)
+###[str count方法](http://www.runoob.com/python/att-string-count.html)    
+##Number complement 01192017
+###[类型转换](http://www.cnblogs.com/pylemon/archive/2011/06/30/2093912.html)
+常用的转换函数有:   
+int(str, base)      ==> int  
+bin(num)            ==> str   
+oct(num)            ==> str   
+hex(num)           ==> str  
+int(str, base) 可以讲字符串转换为整型数,base为相应的进制 
+base的范围是2~32 还可以为0,当base=0时,会自动尝试合适的进制 
+base如果不给,缺省情况下会吧字符串向10进制转换, 
+这时如果字符串中有字母则会抛出ValueError异常
+###[字符串](http://www.cnblogs.com/hongten/p/hongten_python_string.html)(http://www.th7.cn/Program/Python/201602/768222.shtml)
+####字符串的遍历
+for x in str:  
+for x in range(len(str)):  
+str[x]是该索引x下的字符串元素  
+####字符串的更新
+print('Python 字符串不能改写。按字符串索引赋值会产生错误:')  
+print('strI[0] = \'x\',这样就会产生错误啦')
+
