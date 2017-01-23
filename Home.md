@@ -7,7 +7,7 @@ len([1, 2, 3]) 3 长度
 ['Hi!'] * 4   ['Hi!', 'Hi!', 'Hi!', 'Hi!'] 重复  
 3 in [1, 2, 3] True 元素是否存在于列表中  
 for x in [1, 2, 3]: print x, 1 2 3 迭代  
-range(start,end)  
+range(start,end)  从0开始 
 ##Hamming Distance 01182017
 ###[位运算](http://www.runoob.com/python/python-operators.html)
 ###[类型转换](http://www.runoob.com/python/python-numbers.html)
@@ -33,4 +33,13 @@ str[x]是该索引x下的字符串元素
 ####字符串的更新
 print('Python 字符串不能改写。按字符串索引赋值会产生错误:')  
 print('strI[0] = \'x\',这样就会产生错误啦')
-
+##Fizz Buzz  01222017
+###List
+j is an empty list, but you're attempting to write to element [0] in the first iteration, which doesn't exist yet.Try the following instead, to add a new element to the end of the list:  
+    python  
+for l in i:  
+j.append(l)    
+###[Range](http://www.iplaypy.com/jinjie/range.html)
+range()函数内只有一个参数，则表示会产生从0开始计数的整数列表：  
+>>> range(4)  
+[0, 1, 2, 3] #python 返回值
