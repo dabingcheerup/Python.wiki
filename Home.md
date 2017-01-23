@@ -42,4 +42,6 @@ j.append(l)
 ###[Range](http://www.iplaypy.com/jinjie/range.html)
 range()函数内只有一个参数，则表示会产生从0开始计数的整数列表：  
 >>> range(4)  
-[0, 1, 2, 3] #python 返回值
+[0, 1, 2, 3] #python 返回值  
+## Intersection of two array & ll
+[list.remove(obj)](http://www.runoob.com/python3/python3-att-list-remove.html) 
