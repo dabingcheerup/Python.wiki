@@ -46,6 +46,6 @@ range(4)
 ## Intersection of two array & ll
 [list.remove(obj)](http://www.runoob.com/python3/python3-att-list-remove.html) 
 ##Third Maximum number
-**Problem:** Given a non-empty array of integers, return the third maximum number in this array. If it does not exist, return the maximum number. The time complexity must be in O(n).
-**My idea:** 1.No the 3nd Max num, return max 2.Exist,return the 3nd max num. First, sort the list; Second, use a counter to find the 3nd max number
+**Problem:** Given a non-empty array of integers, return the third maximum number in this array. If it does not exist, return the maximum number. The time complexity must be in O(n).    
+**My idea:** 1.No the 3nd Max num, return max 2.Exist,return the 3nd max num. First, sort the list; Second, use a counter to find the 3nd max number  
 **My solution**
