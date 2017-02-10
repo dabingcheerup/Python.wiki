@@ -49,3 +49,10 @@ range(4)
 **Problem:** Given a non-empty array of integers, return the third maximum number in this array. If it does not exist, return the maximum number. The time complexity must be in O(n).    
 **My idea:** 1.No the 3nd Max num, return max 2.Exist,return the 3nd max num. First, sort the list; Second, use a counter to find the 3nd max number  
 **My solution**
+##Merge Sorted Array##
+**Problem:** Given two sorted integer arrays nums1 and nums2, merge nums2 into nums1 as one sorted array.   
+Note:You may assume that nums1 has enough space (size that is greater or equal to m + n) to hold additional elements from nums2. The number of elements initialized in nums1 and nums2 are m and n respectively.   
+**My idea:** 1. if nums1 is empty, modify nums1 to be nums2. code: nums1 = nums2 result: nums1 is not changed to be nums2   
+2. if nums1 is not empty, then extend elements to nums1. code: num1.extend(nums2) result: element '0' exist in new nums1   
+3. finally, sort nums1. 
+**My solution**:
