@@ -56,3 +56,12 @@ Note:You may assume that nums1 has enough space (size that is greater or equal t
 2. if nums1 is not empty, then extend elements to nums1. code: num1.extend(nums2) result: element '0' exist in new nums1   
 3. finally, sort nums1. 
 **My solution**:
+##Rotate Array##
+**Problem:**Rotate an array of n elements to the right by k steps. For example, with n = 7 and k = 3, the array [1,2,3,4,5,6,7] is rotated to [5,6,7,1,2,3,4].    
+Note: Try to come up as many solutions as you can, there are at least 3 different ways to solve this problem.    
+**My idea:** extend last k elements to the beginning of the rest list.    
+**My solution:** a = nums[:len(nums)-k] b = nums[len(nums)-k] r= a + b return r  error with input: [1,2]; 1 output: [1,2] expect output: [2,1]    
+**Master:** n = len(nums)  nums[:] = nums[n-k:] + nums[:n-k]       
+equals: k = k % len(nums)  nums[:] = nums[-k:] + nums[:-k]     
+**key:** [截取的赋值](http://blog.csdn.net/rj03hou/article/details/5751573)     
+The problem with Hint:Could you do it in-place with O(1) extra space?  And rtype: void Do not return anything, modify nums in-place instead. 意思直接在nums上操作
